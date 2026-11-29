@@ -221,6 +221,62 @@ body.ky-body-lineage .skiptranslate,
   color: var(--ky-lin-ink);
 }
 
+.ky-lin-ashram {
+  max-width: 42rem;
+  margin: 0 auto clamp(2.5rem, 5vw, 3.5rem);
+  text-align: center;
+}
+
+.ky-lin-ashram-logo {
+  display: block;
+  width: min(100%, 400px);
+  height: auto;
+  margin: 0 auto 1.5rem;
+}
+
+.ky-lin-trustees {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+}
+
+.ky-lin-trustees li {
+  min-width: 0;
+  padding: 1.25rem;
+  border: 1px solid #ecd7ca;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.ky-trustee-name,
+.ky-trustee-role {
+  display: block;
+}
+
+.ky-trustee-name {
+  color: var(--ky-lin-ink);
+  font-size: 1.05rem;
+}
+
+.ky-trustee-role {
+  color: #68564d;
+  font-size: 0.9rem;
+}
+
+.ky-whatsapp-icon {
+  vertical-align: middle;
+}
+
+@media (max-width: 600px) {
+  .ky-lin-ashram-logo {
+    max-width: 300px;
+  }
+}
+
 .ky-lin-block-title {
   font-family: var(--ky-lin-font-display);
   font-size: clamp(1.35rem, 2.5vw, 1.65rem);
